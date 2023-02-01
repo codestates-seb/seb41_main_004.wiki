@@ -163,7 +163,8 @@
 <details>
 <summary>유저 페이지 - 이미지</summary>
 <div style="display: flex; align-items: flex-end; justify-content: flex-start;">
-<img src="https://i.imgur.com/10DU9u8.png" alt="SC_017-모임가입신청" align="top" />
+<img src="https://i.imgur.com/ilMXwgs.png" alt="SC_018-유저페이지(활동내역)" align="top" />
+<img src="https://i.imgur.com/yHKISQX.png" alt="SC_018-유저페이지(리뷰보기)" align="top" />
 </div>
 </details>
 
@@ -231,7 +232,6 @@
 <details>
 <summary>유저 설정 페이지 - 이미지</summary>
 <div style="display: flex; align-items: flex-end; justify-content: flex-start;">
-<img src="https://i.imgur.com/ilMXwgs.png" alt="SC_018-유저페이지(활동내역)" align="top" />
-<img src="https://i.imgur.com/yHKISQX.png" alt="SC_018-유저페이지(리뷰보기)" align="top" />
+<img src="https://i.imgur.com/vLCITs0.png" alt="SC_024-설정 페이지" align="top" />
 </div>
 </details>
