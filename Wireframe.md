@@ -168,3 +168,69 @@
 </details>
 
 
+
+### 프로필 수정 페이지
+회원가입 시 입력한 정보 중 이메일, 비밀번호, 나이, 성별을 제외한 나머지 정보를 수정할 수 있습니다.
+
+<details>
+<summary>프로필 수정 페이지 - 이미지</summary>
+<div style="display: flex; align-items: flex-end; justify-content: flex-start;">
+<img src="https://i.imgur.com/nwIPpWT.png" alt="SC_019-프로필 수정 페이지" align="top" />
+</div>
+</details>
+
+
+### 비밀번호 변경 페이지
+변경 페이지로 이동 전 기존 비밀번호를 입력해야 입장이 가능 하며, 유저의 비밀번호를 변경할 수 있는 페이지이다. 
+
+<details>
+<summary>비밀번호 변경 페이지 - 이미지</summary>
+<div style="display: flex; align-items: flex-end; justify-content: flex-start;">
+<img src="https://i.imgur.com/n0KTCZG.png" alt="SC_020-비밀번호 변경 페이지" align="top" />
+</div>
+</details>
+
+
+### 팔로잉, 팔로워 확인 페이지
+유저가 팔로잉 한 유저와 팔로우 한 유저를 확인할 수 있는 페이지입니다.
+
+<details>
+<summary>팔로잉, 팔로워 확인 페이지 - 이미지</summary>
+<div style="display: flex; align-items: flex-end; justify-content: flex-start;">
+<img src="https://i.imgur.com/A6iKiD6.png" alt="SC_021-팔로잉,팔로워 확인 페이지(팔로우)" align="top" />
+<img src="https://i.imgur.com/T1yuwQy.png" alt="SC_021-팔로잉,팔로워 확인 페이지(팔로워)" align="top" />
+</div>
+</details>
+
+
+### 모임 리뷰 작성 페이지
+참가한 모임이 종료 될 시 입장이 가능 하며, 해당 모임의 리뷰를 작성할 수 있습니다.
+
+<details>
+<summary>모임 리뷰 작성 페이지 - 이미지</summary>
+<div style="display: flex; align-items: flex-end; justify-content: flex-start;">
+<img src="https://i.imgur.com/F3W1kWE.png" alt="SC_022-모임 리뷰 작성 페이지" align="top" />
+</div>
+</details>
+
+
+### 유저 신고 페이지
+본인을 제외한 다른 유저의 페이지에서 들어올 수 있으며, 해당 유저를 신고할 수 있습니다.
+
+<details>
+<summary>유저 신고 페이지 - 이미지</summary>
+<div style="display: flex; align-items: flex-end; justify-content: flex-start;">
+<img src="https://i.imgur.com/6bs7IWU.png" alt="SC_023-유저 신고 페이지" align="top" />
+</div>
+</details>
+
+
+### 유저 설정 페이지
+마이페이지에서 들어올 수 있으며, 로그아웃 및 회원탈퇴를 할 수 있는 페이지입니다.
+
+<details>
+<summary>유저 설정 페이지 - 이미지</summary>
+<div style="display: flex; align-items: flex-end; justify-content: flex-start;">
+<img src="https://i.imgur.com/vLCITs0.png" alt="SC_024-설정 페이지" align="top" />
+</div>
+</details>
