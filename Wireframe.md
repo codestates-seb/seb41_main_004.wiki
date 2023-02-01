@@ -5,7 +5,7 @@
 처음 시작 시 전체 파일을 불러오는동안 로딩을 하는 페이지입니다.
 
 <details>
-<summary>Wireframe - 이미지</summary>
+<summary>로딩 페이지 - 이미지</summary>
 <div style="display: flex">
 <img src="https://i.imgur.com/2BZAG7P.png" alt="SC_001-로딩페이지" align="top" />
 </div>
@@ -16,7 +16,7 @@
 이메일, 패스워드를 입력받아 로그인을 시도 할 수 있는 페이지입니다.
 
 <details>
-<summary>Wireframe - 이미지</summary>
+<summary>로그인 페이지 - 이미지</summary>
 <div style="display: flex">
 <img src="https://i.imgur.com/2xCvWam.png" alt="SC_002-로그인페이지" align="top" />
 </div>
@@ -28,7 +28,7 @@
 다음 추가정보인 관심사, 프로필 사진,  자기소개, 나이, 성별을 입력 받습니다.
 
 <details>
-<summary>Wireframe - 이미지</summary>
+<summary>회원가입 페이지 - 이미지</summary>
 <div style="display: flex; align-items: flex-end; justify-content: flex-start;">
 <img src="https://i.imgur.com/b9NY4x8.png" alt="SC_003-회원가입 페이지?(필수 정보 페이지)" align="top" />
 <img src="https://i.imgur.com/hxzdjh1.png" alt="SC_004-회원가입 페이지?(추가 정보 페이지)" align="top" />
@@ -40,7 +40,7 @@
 회원가입 시 등록된 이메일을 입력 받아 해당 메일로 (초기화 된 비밀번호 or 비밀번호를 수정 할 수 있는 페이지 링크)를 보내줍니다.
 
 <details>
-<summary>Wireframe - 이미지</summary>
+<summary>비밀번호 찾기 - 이미지</summary>
 <div style="display: flex; align-items: flex-end; justify-content: flex-start;">
 <img src="https://i.imgur.com/9t1OTM6.png" alt="SC_005-비밀번호 찾기 페이지" align="top" />
 </div>
@@ -51,7 +51,7 @@
 추천, 날짜별, 관심사별 모임 목록을 조회 할 수 있습니다.
 
 <details>
-<summary>Wireframe - 이미지</summary>
+<summary>메인 페이지 - 이미지</summary>
 <div style="display: flex; align-items: flex-end; justify-content: flex-start;">
 <img src="https://i.imgur.com/KtdC982.png" alt="SC_006-메인페이지(추천)" align="top" />
 <img src="https://i.imgur.com/uGxDyFQ.png" alt="SC_006-메인페이지(카테고리)" align="top" />
