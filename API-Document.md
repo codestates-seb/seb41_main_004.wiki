@@ -1,13 +1,9 @@
 # API Document
 현재 어플리케이션에서 사용할 수 있는 api입니다.
 
-<a href='https://documenter.getpostman.com/view/25191953/2s8Z73wpfm' target='_blank'>
- api 상세정보 보러가기 | 클릭!
-</a>
+api 상세정보 보러가기 <a href='https://documenter.getpostman.com/view/25191953/2s8Z73wpfm' target='_blank'>click!</a>
 <br>
-<a href='http://ec2-13-209-243-35.ap-northeast-2.compute.amazonaws.com:8080/docs/index.html' target='_blank'>
- Spring REST Docs | 클릭!
-</a>
+Spring REST Docs <a href='http://ec2-13-209-243-35.ap-northeast-2.compute.amazonaws.com:8080/docs/index.html' target='_blank'>click!</a>
 
 
 
