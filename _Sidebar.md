@@ -1,4 +1,4 @@
-<h2><a href="https://github.com/codestates-seb/seb41_main_004/wiki"></a></h2>
+<h2><a href="https://github.com/codestates-seb/seb41_main_004/wiki">🏠 Home</a></h2>
 
 <h3>👫 Team</h3>
 <ul>
