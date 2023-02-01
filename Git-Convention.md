@@ -1,3 +1,4 @@
+<h1>Git Convention<h1>
 <h2>1. Issue</h2>
 <ul>
 <li>이슈 생성시 적절한 라벨과 프로젝트를 지정 후 게시합니다.</li>
