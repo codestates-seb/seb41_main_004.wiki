@@ -58,3 +58,16 @@
 <img src="https://i.imgur.com/VsISaSH.png" alt="SC_006-메인페이지(날짜별)" align="top" />
 </div>
 </details>
+
+
+### 채팅 페이지
+1:1, 단체 채팅의 목록을 확인할 수 있는 페이지입니다<br>
+채팅 리스트에서 해당 채팅을 선택시 이동합니다. 대화방에 있는 사람과 채팅 할 수 있습니다.
+
+<details>
+<summary>채팅 페이지 - 이미지</summary>
+<div style="display: flex; align-items: flex-end; justify-content: flex-start;">
+<img src="https://i.imgur.com/X1eTEmE.png" alt="SC_007-채팅리스트페이지" align="top" />
+<img src="https://i.imgur.com/G7jecJd.png" alt="SC_008-채팅페이지" align="top" />
+</div>
+</details>
