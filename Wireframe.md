@@ -61,7 +61,7 @@
 
 
 ### 채팅 페이지
-1:1, 단체 채팅의 목록을 확인할 수 있는 페이지입니다<br>
+1:1, 단체 채팅의 목록을 확인할 수 있는 페이지입니다.<br>
 채팅 리스트에서 해당 채팅을 선택시 이동합니다. 대화방에 있는 사람과 채팅 할 수 있습니다.
 
 <details>
@@ -71,3 +71,100 @@
 <img src="https://i.imgur.com/G7jecJd.png" alt="SC_008-채팅페이지" align="top" />
 </div>
 </details>
+
+
+### 모임 검색 페이지
+모임을 검색할 수 있는 페이지입니다.
+제목, 내용에 키워드를 포함한 모임을 검색합니다.
+
+<details>
+<summary>모임 검색 페이지 - 이미지</summary>
+<div style="display: flex; align-items: flex-end; justify-content: flex-start;">
+<img src="https://i.imgur.com/113KFNe.png" alt="SC_010-검색페이지" align="top" />
+<img src="https://i.imgur.com/dlb25dB.png" alt="SC_010-검색페이지(검색완료)" align="top" />
+</div>
+</details>
+
+
+### 모임 생성 페이지
+유저가 호스트로써 모임을 생성할 수 있는 페이지입니다.<br>
+모임 생성 페이지에서 작성 완료 후 실질적으로 어떠하게 표시 될 지 확인할 수 있습니다.
+
+<details>
+<summary>모임 생성 페이지 - 이미지</summary>
+<div style="display: flex; align-items: flex-end; justify-content: flex-start;">
+<img src="https://i.imgur.com/pX7Dm4h.png" alt="SC_009-모임생성페이지" align="top" />
+<img src="https://i.imgur.com/vYHZQQN.png" alt="SC_011-모임생성전미리보기" align="top" />
+</div>
+</details>
+
+
+### 모임 상세 페이지
+모임의 상세 정보를 확인할 수 있는 페이지입니다.<br>
+호스트일 경우 모임삭제가 가능하며, 멤버 관리및 수정 페이지로 이동 할 수 있습니다.
+
+<details>
+<summary>모임 상세 페이지 - 이미지</summary>
+<div style="display: flex; align-items: flex-end; justify-content: flex-start;">
+<img src="https://i.imgur.com/oqe6ExD.png" alt="SC_012-모임상세페이지" align="top" />
+<img src="https://i.imgur.com/4qhIw6e.png" alt="SC_013-모임설정" align="top" />
+</div>
+</details>
+
+
+### 모임 수정 페이지
+설정 페이지를 통해 입장이 가능하며, 생성한 모임의 정보를 수정할 수 있다.
+
+<details>
+<summary>모임 수정 페이지 - 이미지</summary>
+<div style="display: flex; align-items: flex-end; justify-content: flex-start;">
+<img src="https://i.imgur.com/5VAJmW1.png" alt="SC_014-모임수정" align="top" />
+</div>
+</details>
+
+
+### 모임 멤버 관리 페이지
+설정 페이지를 통해 입장이 가능하며, 모임에 참가 신청을 한 유저를 승낙,거절 을 할 수 있고 현재 모임에 참여중인 유저를 확인,추방 가능하다. 
+
+<details>
+<summary>모임 멤버 관리 페이지 - 이미지</summary>
+<div style="display: flex; align-items: flex-end; justify-content: flex-start;">
+<img src="https://i.imgur.com/T7PIKuB.png" alt="SC_015-모임멤버관리" align="top" />
+<img src="https://i.imgur.com/JkbJ1W9.png" alt="SC_015_02-모임멤버관리" align="top" />
+</div>
+</details>
+
+
+### 모임 신고 작성 페이지
+호스트를 제외한 모든 유저가 들어갈 수 있으며, 모임을 신고할 수 있습니다.
+
+<details>
+<summary>모임 신고 작성 페이지 - 이미지</summary>
+<div style="display: flex; align-items: flex-end; justify-content: flex-start;">
+<img src="https://i.imgur.com/dBApICJ.png" alt="SC_016-모임신고작성" align="top" />
+</div>
+</details>
+
+
+### 모임 가입 신청 페이지
+모임 상세페이지에서 들어 올 수 있으며, 모임 가입 신청을 할 수 있습니다.
+
+<details>
+<summary>모임 가입 신청 페이지 - 이미지</summary>
+<div style="display: flex; align-items: flex-end; justify-content: flex-start;">
+<img src="https://i.imgur.com/10DU9u8.png" alt="SC_017-모임가입신청" align="top" />
+</div>
+</details>
+
+
+### 유저 페이지(마이 페이지 겸용)
+유저의 정보들을 조회할 수 있고, 자신의 정보도 조회할 수 있는 페이지입니다.
+
+<details>
+<summary>유저 페이지 - 이미지</summary>
+<div style="display: flex; align-items: flex-end; justify-content: flex-start;">
+<img src="https://i.imgur.com/10DU9u8.png" alt="SC_017-모임가입신청" align="top" />
+</div>
+</details>
+
+
