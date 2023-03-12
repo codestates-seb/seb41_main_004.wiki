@@ -1,4 +1,3 @@
-<details>
 <summary>
 <span style="font-size:16px;"> 기수진 </span><br>
 <a href="https://github.com/KISOOJIN"><img src="https://img.shields.io/badge/github-KISOOJIN-bb2649?style=flat-square&logo=github"/></a>
@@ -6,7 +5,6 @@
 <div>
 즐겁게 메인 프로젝트 아지트를 마무리할 수 있어서 너무 감사하고 행복합니다! 처음에 과연 잘 할 수 있을까? 걱정됐지만 나 자신을 믿고 팀원들을 믿고 하나하나 헤쳐나가다보니 즐겁게 마무리 할 수 있었습니다. 아지트 프로젝트를 하면서 많이 배우고 오류의 고통을 이겨나가고 하루하루 성장할 수 있는 시간이었습니다!! 이 경험을 소중히 간직하며 앞으로도 배움이라는 즐거움과 오류를 만났을 때 의연하게 대처할 수 있는 끈기와 강철멘탈을 보유하도록 노력하려 합니다! 
 </div>
-</details>
 <p>
 
 - Role : Team Member
@@ -14,7 +12,6 @@
 - KISOOJIN's DevLog : [Click!](https://github.com/codestates-seb/seb41_main_004/issues?q=is%3Aopen+is%3Aissue+label%3ADevLog+assignee%3AKISOOJIN)
 </p>
 
-<details>
 <summary>
 <span style="font-size:16px;"> 김예본 </span><br>
 <a href="https://github.com/FE012"><img src="https://img.shields.io/badge/github-FE012-bb2649?style=flat-square&logo=github"/></a>
@@ -22,7 +19,6 @@
 <div>
 좋은 팀원분들을 만나 프로젝트를 끝까지 잘 마무리한 것 같아서 모든 팀원분들께 감사하다고 말씀 전하고 싶습니다. 처음에 팀에 들어왔을 때 내가 이 기능들을 구현할 수 있을까 의구심이 들었는데 문제가 생길 때마다 같이 고민해 주시고 피드백 해주셔서 자신감을 얻었고, 한달동안 많은 걸 배우고 성장한 것 같습니다. 아지트 프로젝트에서 배웠던 경험을 토대로 취업해서도 많이 적용할 수 있을 거라 생각합니다. 4조 Azit 다들 고생하셨습니다!!
 </div>
-</details>
 <p>
 
 - Role : Team Member
@@ -30,7 +26,6 @@
 - FE012's DevLog : [Click!](https://github.com/codestates-seb/seb41_main_004/issues?q=is%3Aopen+is%3Aissue+label%3ADevLog+assignee%3AFE012)
 </p>
 
-<details>
 <summary>
 <span style="font-size:16px;"> 조강열 </span><br>
 <a href="https://github.com/CHOGANGYEOL"><img src="https://img.shields.io/badge/github-CHOGANGYEOL-bb2649?style=flat-square&logo=github"/></a>
@@ -38,7 +33,6 @@
 <div>
 한달간, 아주 유익하고 재밌는 시간이였습니다. 처음부터 기획해서 개발까지 한다는 경험은 앞으로도 많이 없을 것 같아 새롭게 알아가는 기술도 많았고, 이렇게 프로젝트를 진행했다는 점이 너무 좋았습니다. 아직 구현못한 기능은 차차 리팩토링 시간을 가져 마무리를 짓고 싶은 마음입니다.
 </div>
-</details>
 <p>
 
 - Role : Team Leader
@@ -46,7 +40,6 @@
 - CHOGANGYEOL's DevLog : [Click!](https://github.com/codestates-seb/seb41_main_004/issues?q=is%3Aopen+is%3Aissue+label%3ADevLog+assignee%3ACHOGANGYEOL)
 </p>
 
-<details>
 <summary>
 <span style="font-size:16px;"> 박주연 </span><br>
 <a href="https://github.com/zoeypark"><img src="https://img.shields.io/badge/github-zoeypark-bb2649?style=flat-square&logo=github"/></a>
@@ -54,7 +47,6 @@
 <div>
 7명이 하나의 목표를 가지고, 함께 의견을 내고 다같이 고민하며 쉼없이 달려 온 이번 프로젝트 경험은 저를 어느 때보다도 더 성장할 수 있도록 만들어 주는 자양분이 될 것 같습니다. 열정 넘치고 배려심 있는 좋은 팀원 분들 덕분에 매일 즐거웠고, 어려운 일들도 잘 극복했으며, 마지막까지 즐겁게 마무리할 수 있었습니다. 모두들 한달 동안 정말 고생 많으셨고, 앞으로 각자의 자리에서 더욱 성장한 모습으로 다시 뵐 수 있었으면 좋겠습니다. 감사합니다! :)
 </div>
-</details>
 <p>
 
 - Role : Team Member
@@ -62,7 +54,6 @@
 - zoeypark's DevLog : [Click!](https://github.com/codestates-seb/seb41_main_004/issues?q=is%3Aopen+is%3Aissue+label%3ADevLog+assignee%3Azoeypark)
 </p>
 
-<details>
 <summary>
 <span style="font-size:16px;"> 박승우 </span><br>
 <a href="https://github.com/hionpu"><img src="https://img.shields.io/badge/github-hionpu-bb2649?style=flat-square&logo=github"/></a>
@@ -70,7 +61,6 @@
 <div>
 프리프로젝트에서 전혀 개발 경험을 하지 못하고 메인프로젝트에 진입하게 돼서 걱정을 많이 했다. 개발 속도가 느려서 계획 단계에서 내가 담당하기로 한 부분 중 꽤 많은 부분을 다른 팀원분이 많이 가져가셨지만 나머지 부분은 제법 나름 뿌듯한 수준으로 구현했다. 이제 뭘 더 공부해야 하는지도 알았으니 공부에 매진해야지.
 </div>
-</details>
 <p>
 
 - Role : Team Member
@@ -78,7 +68,6 @@
 - hionpu's DevLog : [Click!](https://github.com/codestates-seb/seb41_main_004/issues?q=is%3Aopen+is%3Aissue+label%3ADevLog+assignee%3Ahionpu)
 </p>
 
-<details>
 <summary>
 <span style="font-size:16px;"> 윤창록 </span><br>
 <a href="https://github.com/my-roki"><img src="https://img.shields.io/badge/github-my--roki-bb2649?style=flat-square&logo=github"/></a>
@@ -94,7 +83,6 @@
   모두들 고생하셨습니다. 
   
 </div>
-</details>
 <p>
 
 - Role : Team Member
@@ -102,7 +90,6 @@
 - my-roki's DevLog : [Click!](https://github.com/codestates-seb/seb41_main_004/issues?q=is%3Aopen+is%3Aissue+label%3ADevLog+assignee%3Amy-roki)
 </p>
 
-<details>
 <summary>
 <span style="font-size:16px;"> 이연희 </span><br>
 <a href="https://github.com/yeonini"><img src="https://img.shields.io/badge/github-yeonini-bb2649?style=flat-square&logo=github"/></a>
@@ -116,7 +103,6 @@
 
 한 달이라는 시간 동안 수고 정말 많으셨고,  모두 잘하시는 분들이셔서 좋은 결과 있으실 거라 믿어 의심치 않습니다. 항상 파이팅입니다!😊👍
 </div>
-</details>
 <p>
 
 - Role : Team Member
